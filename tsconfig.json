@@ -14,12 +14,19 @@
     "jsx": "preserve",
     "incremental": true,
     "plugins": [
-      {
-        "name": "next"
-      }
+      { "name": "next" }
     ],
+    "baseUrl": ".",
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@/components/*": ["./app/components/*"],
+      "@/ui/*": ["./app/components/ui/*"],
+      "@/lib/*": ["./app/lib/*"],
+      "@/assets/*":["./app/assets/*"],
+      "@/hooks/*":["./app/hooks/*"] ,
+      "@/types/*":["./app/types/*"],
+      "@/const/*":["./app/const/*"],
+      "@/store/*":["./app/store/*"]
     }
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
